@@ -1,157 +1,289 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Garden Bondo | Family Retreat & Events Venue</title>
-  <meta name="description" content="Premium hospitality website concept for The Garden Bondo — dining, family leisure, events, and bookings." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Garden Bondo | Luxury Nature Retreat, Dining & Events</title>
+  <meta name="description" content="A world-class website concept for The Garden Bondo, designed to hotel-grade standards with immersive hospitality storytelling, premium galleries, dining, stays, events, and direct booking journeys.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-  <div class="site-shell">
-    <header class="topbar">
-      <div class="container nav-wrap">
-        <a class="brand" href="index.html">
-          <span class="brand-mark">TG</span>
-          <span>
-            <strong>The Garden Bondo</strong>
-            <small>Family Retreat • Events • Dining</small>
-          </span>
-        </a>
-        <nav class="nav">
-          <a href="index.html" class="active">Home</a>
-          <a href="about.html">About</a>
-          <a href="experiences.html">Experiences</a>
-          <a href="gallery.html">Gallery</a>
-          <a href="contact.html">Contact</a>
-        </nav>
-        <a class="btn btn-primary" href="contact.html">Book Now</a>
+  <header class="topbar">
+    <div class="container nav-row">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo.jpg" alt="The Garden Bondo logo">
+        <span>The Garden Bondo<small>Nature retreat · dining · events</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="stay.html">Stay</a>
+        <a href="dining.html">Dining</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-secondary" href="gallery.html">View Gallery</a>
+        <a class="btn btn-primary" href="contact.html">Reserve Now</a>
       </div>
-    </header>
+      <button class="mobile-toggle" aria-label="Open menu">☰</button>
+    </div>
+    <div class="container mobile-panel">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="stay.html">Stay</a>
+      <a href="dining.html">Dining</a>
+      <a href="events.html">Events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
 
-    <main>
-      <section class="hero">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <span class="eyebrow">The hidden gem in Bondo</span>
-            <h1>A premium destination for family time, dining, and unforgettable events.</h1>
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-grid">
+          <div class="reveal">
+            <span class="eyebrow">A hidden gem, elevated</span>
+            <h1>Where garden serenity meets luxury hospitality.</h1>
             <p>
-              This website concept positions The Garden Bondo as a polished hospitality brand with a stronger online presence, clearer service offerings, and direct booking touchpoints.
+              This premium concept repositions The Garden Bondo like a destination resort brand: cinematic storytelling, polished booking flows, elevated event presentation, and a fully responsive guest experience crafted to international hospitality standards.
             </p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="contact.html">Reserve an Event</a>
-              <a class="btn btn-secondary" href="experiences.html">Explore Experiences</a>
+              <a class="btn btn-primary" href="contact.html">Book an Experience</a>
+              <a class="btn btn-ghost" href="events.html">Explore Events</a>
             </div>
-            <div class="hero-stats">
-              <div><strong>Family</strong><span>Leisure destination</span></div>
-              <div><strong>Dining</strong><span>Relaxed garden meals</span></div>
-              <div><strong>Events</strong><span>Weddings • Parties • Team building</span></div>
-            </div>
-          </div>
-          <div class="hero-visual">
-            <div class="glass-card large-card">
-              <span class="tag">Open-air ambience</span>
-              <h3>Elevated outdoor hospitality</h3>
-              <p>Built to showcase nature, celebration, and memorable guest experiences in one refined online destination.</p>
-            </div>
-            <div class="floating-panel">
-              <span>Featured</span>
-              <strong>Weddings • Family Days • Team Building</strong>
+            <div class="stats-strip">
+              <div class="stat"><strong>Luxury</strong><span>Visual identity and resort-grade storytelling</span></div>
+              <div class="stat"><strong>Dining</strong><span>Garden food moments and open-air ambience</span></div>
+              <div class="stat"><strong>Family</strong><span>Pool, play, relaxation, and shared memories</span></div>
+              <div class="stat"><strong>Events</strong><span>Weddings, social functions, retreats, and more</span></div>
             </div>
           </div>
-        </div>
-      </section>
 
-      <section class="section">
-        <div class="container">
+          <aside class="hero-card reveal">
+            <span class="eyebrow">Guest inquiry</span>
+            <h3>Plan your next escape</h3>
+            <p>Designed like a luxury hotel booking panel for instant action and clear guest intent.</p>
+            <form class="quick-booking">
+              <div class="row">
+                <div class="field">
+                  <label>Arrival</label>
+                  <input type="date">
+                </div>
+                <div class="field">
+                  <label>Departure</label>
+                  <input type="date">
+                </div>
+              </div>
+              <div class="row">
+                <div class="field">
+                  <label>Experience</label>
+                  <select>
+                    <option>Day visit</option>
+                    <option>Dining</option>
+                    <option>Weekend stay</option>
+                    <option>Wedding</option>
+                    <option>Team building</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label>Guests</label>
+                  <select>
+                    <option>1–2</option>
+                    <option>3–6</option>
+                    <option>7–20</option>
+                    <option>20+</option>
+                  </select>
+                </div>
+              </div>
+              <a class="btn btn-primary" href="contact.html">Start Reservation</a>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="container">
+        <div class="grid-4 reveal">
+          <article class="card">
+            <div class="icon-pill">✦</div>
+            <h3>Luxury-first design</h3>
+            <p>Large-format imagery, elegant spacing, layered textures, and premium typography inspired by top hospitality brands.</p>
+          </article>
+          <article class="card">
+            <div class="icon-pill">◎</div>
+            <h3>Mobile excellence</h3>
+            <p>Responsive layouts, fast-loading visuals, clear CTAs, and touch-friendly sections for modern travelers on any device.</p>
+          </article>
+          <article class="card">
+            <div class="icon-pill">◆</div>
+            <h3>Revenue-ready journeys</h3>
+            <p>Built to support bookings, package pages, enquiries, weddings, corporate retreats, and premium leisure promotion.</p>
+          </article>
+          <article class="card">
+            <div class="icon-pill">◌</div>
+            <h3>Brand authority</h3>
+            <p>Moves the destination beyond social media into a polished digital property worthy of premium guests and partners.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-feature">
+        <div class="reveal">
           <div class="section-head">
-            <span class="eyebrow">Why this website works</span>
-            <h2>A stronger digital identity for a fast-growing venue</h2>
-          </div>
-          <div class="grid three">
-            <article class="card">
-              <h3>Premium positioning</h3>
-              <p>Moves the brand beyond social media into a credible hospitality website suitable for guests, families, and event planners.</p>
-            </article>
-            <article class="card">
-              <h3>Clear service pages</h3>
-              <p>Separates dining, events, gallery, and contact information so visitors can understand the offering quickly.</p>
-            </article>
-            <article class="card">
-              <h3>Booking-ready</h3>
-              <p>Includes strong call-to-action sections that can later connect to WhatsApp, forms, payments, or a full reservation system.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section soft">
-        <div class="container split">
-          <div>
-            <span class="eyebrow">Signature experiences</span>
-            <h2>Designed for everyday relaxation and special occasions</h2>
+            <span class="eyebrow dark">Signature positioning</span>
+            <h2>A lifestyle destination, not just a venue.</h2>
             <p>
-              The Garden Bondo is presented here as a lifestyle destination: a place for meals away from town pressure, children's fun, beautiful outdoor events, and memorable group experiences.
+              The Garden Bondo becomes an experience brand here — a place for poolside leisure, refined gatherings, family weekends, intimate stays, and memorable celebrations surrounded by greenery.
             </p>
-            <ul class="feature-list">
-              <li>Garden dining and relaxed hangouts</li>
-              <li>Family-friendly leisure environment</li>
-              <li>Celebrations, weddings, and social events</li>
-              <li>Corporate gatherings and team building</li>
-            </ul>
           </div>
-          <div class="stack-cards">
-            <div class="mini-card">
-              <h3>Events</h3>
-              <p>Elegant spaces for weddings, birthdays, and private functions.</p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="icon-pill">🏡</div>
+              <div><strong>Nature-led retreat</strong><p>Garden atmosphere, open spaces, landscaped corners, and calm visual rhythm.</p></div>
             </div>
-            <div class="mini-card">
-              <h3>Food & ambience</h3>
-              <p>Comfortable open-air setting with social, family-style appeal.</p>
+            <div class="feature-item">
+              <div class="icon-pill">🍽</div>
+              <div><strong>Destination dining</strong><p>Food presentation, social seating, and polished bar or restaurant storytelling.</p></div>
             </div>
-            <div class="mini-card">
-              <h3>Weekends</h3>
-              <p>A polished leisure brand for memorable local getaways.</p>
+            <div class="feature-item">
+              <div class="icon-pill">💍</div>
+              <div><strong>Celebration-ready</strong><p>Elegant framing for weddings, birthdays, launches, photo sessions, and private functions.</p></div>
             </div>
           </div>
         </div>
-      </section>
+        <div class="image-stack reveal">
+          <img class="img-a" src="assets/images/14.jpg" alt="Beautiful landscaped garden at The Garden Bondo">
+          <img class="img-b" src="assets/images/16.jpg" alt="Stylish bedroom at The Garden Bondo">
+          <div class="floating-note">
+            <strong>Hotel-grade presentation</strong>
+            <span class="muted">Every section is designed to feel more premium, more trusted, and more desirable.</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-      <section class="section">
-        <div class="container cta-band">
+    <section class="section compact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow dark">Curated highlights</span>
+          <h2>Built around the experiences guests actually remember</h2>
+          <p>From day visits and food moments to intimate stays and social events, the website highlights the strongest emotional reasons to choose the destination.</p>
+        </div>
+        <div class="mosaic reveal">
+          <article class="tile large">
+            <img src="assets/images/15.jpg" alt="Main hospitality structure and lawn">
+            <div class="tile-overlay"><strong>Resort ambience</strong><br>Arrival moments that feel spacious, warm, and premium.</div>
+          </article>
+          <article class="tile">
+            <img src="assets/images/10.jpg" alt="Pool view">
+            <div class="tile-overlay"><strong>Pool leisure</strong><br>Family fun and relaxing weekend energy.</div>
+          </article>
+          <article class="tile">
+            <img src="assets/images/19.jpg" alt="Bar and lounge">
+            <div class="tile-overlay"><strong>Bar & lounge</strong><br>Hospitality spaces with a refined social feel.</div>
+          </article>
+          <article class="tile">
+            <img src="assets/images/13.jpg" alt="Plated meals">
+            <div class="tile-overlay"><strong>Dining moments</strong><br>Food should look as inviting online as it feels in person.</div>
+          </article>
+          <article class="tile">
+            <img src="assets/images/2.jpg" alt="Garden sitting area">
+            <div class="tile-overlay"><strong>Garden experiences</strong><br>Beautiful corners for slow afternoons and celebrations.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container band reveal">
+        <div class="band-grid">
           <div>
-            <span class="eyebrow">Next upgrade</span>
-            <h2>Ready for direct bookings, packages, and a WhatsApp button</h2>
-            <p>This version is a premium static website. The next version can add live inquiry forms, pricing packages, map integration, and real gallery images.</p>
+            <span class="eyebrow">Wedding & retreat ready</span>
+            <h2>From “nice place” to an event destination people actively search for.</h2>
+            <p>
+              This concept introduces the visual standards, service structure, and persuasive copy needed for weddings, conferences, birthdays, family days, and corporate retreats.
+            </p>
           </div>
-          <a class="btn btn-primary" href="contact.html">Open Contact Page</a>
+          <div>
+            <a class="btn btn-secondary" href="events.html">See Event Spaces</a>
+          </div>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
 
-    <footer class="footer">
-      <div class="container footer-grid">
+    <section class="section compact">
+      <div class="container">
+        <div class="section-head reveal center" style="margin-inline:auto;">
+          <span class="eyebrow dark">Social proof section</span>
+          <h2>Premium websites make every guest feel reassured before they arrive</h2>
+          <p>These sample testimonials show how the website can speak with confidence, warmth, and hospitality polish.</p>
+        </div>
+        <div class="testimonials reveal">
+          <article class="card quote">
+            <p>“The visual experience instantly makes the place feel established, elegant, and worth booking for our family event.”</p>
+            <strong>Event guest perspective</strong>
+            <span>Weddings & celebrations</span>
+          </article>
+          <article class="card quote">
+            <p>“It now looks like a destination resort brand, not just a page online. The storytelling is far more powerful.”</p>
+            <strong>Brand positioning perspective</strong>
+            <span>Marketing & digital growth</span>
+          </article>
+          <article class="card quote">
+            <p>“The flow feels modern, luxurious, and easy to use. On mobile, it still feels polished and intentional.”</p>
+            <strong>Guest booking perspective</strong>
+            <span>User experience & trust</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-shell">
+      <div class="footer-grid">
         <div>
-          <h3>The Garden Bondo</h3>
-          <p>A premium website concept for a family retreat, dining, and events destination in Bondo.</p>
+          <div class="footer-brand">
+            <img src="assets/images/logo.jpg" alt="The Garden Bondo logo">
+            <div><strong>The Garden Bondo</strong><br><span>Luxury nature retreat concept</span></div>
+          </div>
+          <p>A premium multi-page website concept built with your uploaded images and styled to feel like a top-tier hospitality brand.</p>
         </div>
         <div>
-          <h4>Pages</h4>
+          <h4>Explore</h4>
           <a href="about.html">About</a>
-          <a href="experiences.html">Experiences</a>
+          <a href="stay.html">Stay</a>
+          <a href="dining.html">Dining</a>
+          <a href="events.html">Events</a>
+        </div>
+        <div>
+          <h4>Media</h4>
           <a href="gallery.html">Gallery</a>
+          <a href="https://www.facebook.com/TheGardenBondo" target="_blank" rel="noopener">Facebook page</a>
           <a href="contact.html">Contact</a>
         </div>
         <div>
-          <h4>Contact</h4>
-          <p>Kapiyo Junction, off Bondo–Usenge Road</p>
-          <p>Phone numbers can be connected here</p>
+          <h4>Crafted for</h4>
+          <p>GitHub Pages deployment</p>
+          <p>Luxury-first presentation</p>
+          <p>Responsive modern browsing</p>
+          <p>Booking-led growth</p>
         </div>
       </div>
-    </footer>
-  </div>
+      <p style="margin:28px 0 0; color:rgba(255,255,255,.56);">© <span id="year"></span> The Garden Bondo. Designed as a world-class hospitality concept.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="contact.html" aria-label="Go to contact page">✆</a>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
